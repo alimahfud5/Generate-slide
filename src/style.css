@@ -752,3 +752,415 @@ footer {
     padding: 9px;
   }
 } 
+/* ===== MULTI TEMPLATE POLRI ===== */
+
+.field-help {
+  display: block;
+  color: #8d8177;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.add-slide-group {
+  display: grid;
+  gap: 8px;
+}
+
+.add-slide-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e6d8c4;
+  border-radius: 8px;
+  background: white;
+  color: #70542f;
+  font-size: 10px;
+}
+
+.data-editor {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #eadcc6;
+  border-radius: 9px;
+  background: #fffaf2;
+}
+
+.data-editor h4 {
+  margin: 0;
+  color: #7e1719;
+  font-size: 12px;
+}
+
+.metric-editor {
+  display: grid;
+  gap: 6px;
+  padding: 9px;
+  border: 1px solid #eee2d0;
+  border-radius: 7px;
+  background: white;
+}
+
+.metric-editor label {
+  font-size: 10px;
+  color: #6b5c4d;
+  font-weight: 700;
+}
+
+/* TEMA EMAS ELEGAN */
+.theme-gold {
+  background: linear-gradient(120deg, #fffdf7, #fff 55%, #f7e8cb);
+}
+
+.theme-gold:after {
+  border-color: #b8873c;
+}
+
+/* TEMA MERAH POLRI */
+.theme-red {
+  background: linear-gradient(125deg, #fff, #fff8f0 54%, #f4d9d1);
+}
+
+.theme-red:after {
+  border-color: #9d171d;
+}
+
+.theme-red .art-content h1 {
+  color: #8a1119;
+}
+
+.theme-red .art-footer {
+  border-color: #9d171d;
+  color: #8a1119;
+}
+
+.theme-red .art-footer b,
+.theme-red .stat-boxes div,
+.theme-red .mini-table div:first-child {
+  background: #8b151b;
+}
+
+.theme-red .art-label {
+  border-color: #b43b3f;
+  color: #8b151b;
+}
+
+/* TEMA HITAM EMAS */
+.theme-dark {
+  background: linear-gradient(125deg, #171515, #34201b 58%, #6b4a25);
+  color: white;
+}
+
+.theme-dark:after {
+  border-color: #c99b45;
+}
+
+.theme-dark .art-logo,
+.theme-dark .art-subtitle,
+.theme-dark .art-footer {
+  color: #f0cb78;
+}
+
+.theme-dark .art-content h1 {
+  color: #f7d98c;
+}
+
+.theme-dark .art-body,
+.theme-dark .art-notes,
+.theme-dark .art-period {
+  color: #f1e6d2;
+}
+
+.theme-dark .art-label {
+  color: #f5d58a;
+  border-color: #bd9143;
+}
+
+.theme-dark .art-footer {
+  border-color: #c99b45;
+}
+
+.theme-dark .stat-boxes div,
+.theme-dark .mini-table div:first-child,
+.theme-dark .art-footer b {
+  background: #8a1b1b;
+}
+
+/* TEMA SPLIT MODERN */
+.theme-split {
+  background: linear-gradient(
+    110deg,
+    #751719 0%,
+    #9b2724 38%,
+    #fffaf0 38%,
+    #fff 100%
+  );
+}
+
+.theme-split:after {
+  border-color: #d0a04c;
+}
+
+.theme-split .art-logo {
+  color: #f5d17c;
+}
+
+.theme-split .art-subtitle {
+  color: #8b5b1d;
+}
+
+.theme-split .art-content h1 {
+  color: #81171b;
+}
+
+.theme-split .art-label {
+  color: #8b5b1d;
+}
+
+/* TEMA PUTIH PROFESIONAL */
+.theme-clean {
+  background: white;
+}
+
+.theme-clean:after {
+  border: 2px solid #ded8ce;
+}
+
+.theme-clean .art-content h1 {
+  color: #34302c;
+}
+
+.theme-clean .art-subtitle,
+.theme-clean .art-logo,
+.theme-clean .art-footer {
+  color: #8a6b39;
+}
+
+.theme-clean .art-footer {
+  border-color: #c9b58f;
+}
+
+.theme-clean .art-label {
+  border-color: #c9b58f;
+  color: #8a6b39;
+}
+
+.theme-clean .stat-boxes div,
+.theme-clean .mini-table div:first-child {
+  background: #6c6257;
+}
+
+@media(max-width:750px) {
+  .data-editor {
+    padding: 9px;
+  }
+
+  .add-slide-group select {
+    min-height: 40px;
+  }
+}
+/* ===== MULTI TEMPLATE POLRI ===== */
+
+.field-help {
+  display: block;
+  color: #8d8177;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.add-slide-group {
+  display: grid;
+  gap: 8px;
+}
+
+.add-slide-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e6d8c4;
+  border-radius: 8px;
+  background: white;
+  color: #70542f;
+  font-size: 10px;
+}
+
+.data-editor {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #eadcc6;
+  border-radius: 9px;
+  background: #fffaf2;
+}
+
+.data-editor h4 {
+  margin: 0;
+  color: #7e1719;
+  font-size: 12px;
+}
+
+.metric-editor {
+  display: grid;
+  gap: 6px;
+  padding: 9px;
+  border: 1px solid #eee2d0;
+  border-radius: 7px;
+  background: white;
+}
+
+.metric-editor label {
+  font-size: 10px;
+  color: #6b5c4d;
+  font-weight: 700;
+}
+
+/* TEMA EMAS ELEGAN */
+.theme-gold {
+  background: linear-gradient(120deg, #fffdf7, #fff 55%, #f7e8cb);
+}
+
+.theme-gold:after {
+  border-color: #b8873c;
+}
+
+/* TEMA MERAH POLRI */
+.theme-red {
+  background: linear-gradient(125deg, #fff, #fff8f0 54%, #f4d9d1);
+}
+
+.theme-red:after {
+  border-color: #9d171d;
+}
+
+.theme-red .art-content h1 {
+  color: #8a1119;
+}
+
+.theme-red .art-footer {
+  border-color: #9d171d;
+  color: #8a1119;
+}
+
+.theme-red .art-footer b,
+.theme-red .stat-boxes div,
+.theme-red .mini-table div:first-child {
+  background: #8b151b;
+}
+
+.theme-red .art-label {
+  border-color: #b43b3f;
+  color: #8b151b;
+}
+
+/* TEMA HITAM EMAS */
+.theme-dark {
+  background: linear-gradient(125deg, #171515, #34201b 58%, #6b4a25);
+  color: white;
+}
+
+.theme-dark:after {
+  border-color: #c99b45;
+}
+
+.theme-dark .art-logo,
+.theme-dark .art-subtitle,
+.theme-dark .art-footer {
+  color: #f0cb78;
+}
+
+.theme-dark .art-content h1 {
+  color: #f7d98c;
+}
+
+.theme-dark .art-body,
+.theme-dark .art-notes,
+.theme-dark .art-period {
+  color: #f1e6d2;
+}
+
+.theme-dark .art-label {
+  color: #f5d58a;
+  border-color: #bd9143;
+}
+
+.theme-dark .art-footer {
+  border-color: #c99b45;
+}
+
+.theme-dark .stat-boxes div,
+.theme-dark .mini-table div:first-child,
+.theme-dark .art-footer b {
+  background: #8a1b1b;
+}
+
+/* TEMA SPLIT MODERN */
+.theme-split {
+  background: linear-gradient(
+    110deg,
+    #751719 0%,
+    #9b2724 38%,
+    #fffaf0 38%,
+    #fff 100%
+  );
+}
+
+.theme-split:after {
+  border-color: #d0a04c;
+}
+
+.theme-split .art-logo {
+  color: #f5d17c;
+}
+
+.theme-split .art-subtitle {
+  color: #8b5b1d;
+}
+
+.theme-split .art-content h1 {
+  color: #81171b;
+}
+
+.theme-split .art-label {
+  color: #8b5b1d;
+}
+
+/* TEMA PUTIH PROFESIONAL */
+.theme-clean {
+  background: white;
+}
+
+.theme-clean:after {
+  border: 2px solid #ded8ce;
+}
+
+.theme-clean .art-content h1 {
+  color: #34302c;
+}
+
+.theme-clean .art-subtitle,
+.theme-clean .art-logo,
+.theme-clean .art-footer {
+  color: #8a6b39;
+}
+
+.theme-clean .art-footer {
+  border-color: #c9b58f;
+}
+
+.theme-clean .art-label {
+  border-color: #c9b58f;
+  color: #8a6b39;
+}
+
+.theme-clean .stat-boxes div,
+.theme-clean .mini-table div:first-child {
+  background: #6c6257;
+}
+
+@media(max-width:750px) {
+  .data-editor {
+    padding: 9px;
+  }
+
+  .add-slide-group select {
+    min-height: 40px;
+  }
+}
